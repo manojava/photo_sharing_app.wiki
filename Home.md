@@ -1,5 +1,6 @@
 ## Photo_sharing_app
 Steps
+
 1. Create a new Rails application
    $rails new photo_sharing_app
 
@@ -39,7 +40,8 @@ welcome_index GET    /welcome/index(.:format)     welcome#index
 end
 
 9. Write all RESTful functions in app/controllers/pictures_controller.rb.
-
+ 
+`````````````````````````````````````
    class PicturesController < ApplicationController
 
 def index
@@ -96,7 +98,7 @@ def picture_params
 end
 
 end
-
+````````````````````````````````````
     
 10. Create a Picture model
     $ bin/rails generate model Picture image_url:string name:string description:text place:string
@@ -105,7 +107,7 @@ end
     rake db:migrate
 
 12. Create a new file with form method in app/views/pictures/new.html.erb
-
+    ``````````````````````
     <h1>New Image</h1>
 
 <%= link_to 'Back', pictures_path %>
@@ -135,9 +137,9 @@ end
     <%= f.submit "Post"%>
   </div>
 <% end %>
-
+``````````````````````````````````
 13. Create a new file app/views/pictures/show.html.erb
-
+```````````````````````````````````
     <p>
   <strong>Image:</strong>
   <%= image_tag(@picture.image_url, :alt => "Image", :class=>"new") %>		//displays uplaoded image
@@ -164,10 +166,10 @@ end
 
 <%= stylesheet_link_tag "pictures.scss" %>					
  
-
+`````````````````````````````````````````````
     
 14. List the photos in app/views/pictures/index.html.erb
-
+`````````````````````````````````````````
     <h1>Listing images</h1>
 <%= link_to 'New picture', new_picture_path %>		
 <table>
@@ -194,9 +196,9 @@ end
 </table> 
 
 <%= stylesheet_link_tag "pictures.scss" %>				
-
+````````````````````````````````````````````````
 15. Create a new file app/views/pictures/edit.html.erb
-
+`````````````````````````````````````
     <h1>Edit image</h1>
 
 <%= form_for @picture do |f| %>
@@ -224,7 +226,7 @@ end
  
 <%= link_to 'Back', pictures_path %
 
-
+``````````````````````````````````````````
 16. Added usable links to corresponding views.
 
 17. Open localhost:3000/pictures
