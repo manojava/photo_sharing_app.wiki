@@ -40,9 +40,9 @@ $rails g controller pictures
 ```````````````
 
 ### Write all RESTful functions in app/controllers/pictures_controller.rb.
- ruby CODE 
-`````````````````````````````````````  
- class PicturesController < ApplicationController
+```ruby 
+
+class PicturesController < ApplicationController
 
  def create
   @picture = Picture.new(picture_params)						
@@ -61,7 +61,8 @@ $rails g controller pictures
 
 end
 end 
-```````````````````````````````````
+
+```
     
 ### Create a Picture model
     $ bin/rails generate model Picture image_url:string name:string description:text place:string
