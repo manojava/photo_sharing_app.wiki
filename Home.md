@@ -195,9 +195,38 @@ end
 
 <%= stylesheet_link_tag "pictures.scss" %>				
 
+15. Create a new file app/views/pictures/edit.html.erb
 
-15. Added usable links to corresponding views.
+    <h1>Edit image</h1>
 
-16. Open localhost:3000/pictures
+<%= form_for @picture do |f| %>
 
-17. New picture add using the link 'New Picture'
+  <p>
+    <%= f.label :name %><br>
+    <%= f.text_field :name %>
+  </p>
+
+  <p>
+    <%= f.label :description %><br>
+    <%= f.text_area :description %>
+  </p>
+ <p>
+   <%= f.label :place %><br>
+   <%= f.text_field :place %>
+</p>
+  <p>
+    <%= f.submit %>
+  </p>
+
+<% end %>
+
+
+ 
+<%= link_to 'Back', pictures_path %
+
+
+16. Added usable links to corresponding views.
+
+17. Open localhost:3000/pictures
+
+18. New picture add using the link 'New Picture'
