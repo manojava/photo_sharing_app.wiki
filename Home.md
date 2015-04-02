@@ -1,4 +1,4 @@
-# Photo_sharing_app
+Photo_sharing_app
 ##Steps
 
 ###Create a new Rails application
@@ -112,3 +112,17 @@ Finally
   Add usable links to corresponding views.
 
   Open localhost:3000/pictures
+
+## Screenshots of output
+
+![](https://cloud.githubusercontent.com/assets/11749501/6963719/0122ec5c-d960-11e4-984c-738e44489a63.png)
+
+
+![](https://cloud.githubusercontent.com/assets/11749501/6963539/1714d5ae-d95e-11e4-9448-27dbec535440.png)
+
+
+![](https://cloud.githubusercontent.com/assets/11749501/6963537/14080520-d95e-11e4-82b3-64f78d54721a.png)
+
+
+
+
