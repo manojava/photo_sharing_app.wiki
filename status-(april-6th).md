@@ -323,4 +323,27 @@ end
 
 
 >http://stackoverflow.com/questions/19867354/nameerror-undefined-local-variable-or-method-user-for-mainobject
+
+
+
+>https://news.ycombinator.com/item?id=8664671
+
+
+
+>http://www.w3schools.com/tags/att_form_enctype.asp
 ``````````````````````````````````````````
+
+
+=> Tried by modifying new.html.erb
+`````````````````````````````````
+<%= form_for(@picture, :html => { :multipart => true , :application/json => true  }) do |f| %>
+
+Error: undefined local variable or method `json' for #<#<Class:0x007ffa48457370>:0x007ffa492f1868>
+``````````````````````````````````
+
+````````````````````````````````
+<%= form_for(@picture, :html => { :multipart => true , :enctype => application/json  }) do |f| %>
+
+
+Error: undefined local variable or method `json' for #<#<Class:0x007ffa48457370>:0x007ffa492f1868>
+`````````````````````````````````
