@@ -336,7 +336,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 => Documented some functions in wiki,
 
-## To fetch the list of pictures, 
+-> To fetch the list of pictures, 
 
 hit the url 'http://apricot-crisp-6005.herokuapp.com/pictures.json'
 
@@ -346,7 +346,7 @@ When you hit the url, you will get a response like,
 [{"id":3,"image_url":"/uploads/3","name":"Education","description":"Education description","place":"Bangalore","url":"http://apricot-crisp-6005.herokuapp.com/pictures/3.json"},{"id":4,"image_url":"/uploads/4","name":"Listing ","description":"screen shot:Listing image ","place":"banglore","url":"http://apricot-crisp-6005.herokuapp.com/pictures/4.json"},{"id":5,"image_url":"/uploads/5","name":"FB Ad","description":"Sample fb add description","place":"Shimoga","url":"http://apricot-crisp-6005.herokuapp.com/pictures/5.json"}]
 ``````````````````````````````````````````````````
 
-## To fetch individual picture,
+-> To fetch individual picture,
 
 hit the url 'http://apricot-crisp-6005.herokuapp.com/pictures/3.json'
 
@@ -355,3 +355,24 @@ When you hit the url, you will get a response like,
 ````````````````````````````````````````````````
 {"id":3,"created_at":"2015-04-06T10:55:00.624Z","updated_at":"2015-04-06T10:55:00.640Z","image_url":"/uploads/3","name":"Education","description":"Education description","place":"Bangalore"}
 ````````````````````````````````````````````````
+
+=> Documented picture creation
+
+1. when /picture is loaded, processing starts from index of controller and index.html is rendered.
+
+2. when new picture link is clicked, control goes to new method of controller and new.html is rendered.
+
+3. During entering data to the fields, all data stores in a temporary file.
+
+4. when it is posted, it will enter to the create method of controller. Inserts values into the database and redirects to /pictures/22. Control now comes to show method of controller and renders show.html
+
+5. HTTP methods,
+
+ To create a new picture POST method.
+
+ To fetch current picture GET method.
+
+6. From browser parameters are passed to rails are,
+`````````````````````````````````````````
+parameters: {@original_filename="IMG-20140207-WA0013.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"picture[image]\"; filename=\"IMG-20140207-WA0013.jpg\"\r\nContent-Type: image/jpeg\r\n">, "name"=>"Train", "description"=>"Interior of maharajan express", "place"=>"India"}
+``````````````````````````````````````````
