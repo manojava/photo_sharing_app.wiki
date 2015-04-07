@@ -12,4 +12,8 @@
 
  To fetch current picture GET method.
 
+6. From browser parameters are passed to rails are,
+`````````````````````````````````````````
+parameters: {@original_filename="IMG-20140207-WA0013.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"picture[image]\"; filename=\"IMG-20140207-WA0013.jpg\"\r\nContent-Type: image/jpeg\r\n">, "name"=>"Train", "description"=>"Interior of maharajan express", "place"=>"India"}
+``````````````````````````````````````````
   
