@@ -2,8 +2,6 @@
 
 HTTP method = POST
 
-request data =
-
 URL = /pictures.json
 
 
@@ -39,15 +37,7 @@ HTTP method = DELETE
 
 URL = /picture/3.json
 
-Form Parameters
 
-picture[image] - This should be used a name of input field in which file is getting uploaded
-
-picture[name] - 
-
-picture[description] -
-
-picture[place] -
 
 ## To fetch the list of pictures, 
 
