@@ -466,3 +466,14 @@ Even app did not work properly. There was an error called variable new_path is n
 
 
 -> http://ruby-doc.org/stdlib-1.9.3/libdoc/test/unit/rdoc/Test/Unit/Assertions.html
+
+
+=> Later ran
+
+$ git add
+
+$ git commit
+
+$ git push origin master
+
+$ git push heroku master
