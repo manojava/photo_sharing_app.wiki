@@ -1,6 +1,57 @@
+## To create a new picture
+
+HTTP method = POST
+
+request data =
+
+URL = /pictures.json
+
+
+Form Parameters
+
+picture[image] - This should be used a name of input field in which file is getting uploaded
+
+picture[name] - 
+
+picture[description] -
+
+picture[place] -
+
+## To Update a picture
+
+HTTP method = PUT
+
+URL = /picture/3.json
+
+Form Parameters
+
+picture[image] - This should be used a name of input field in which file is getting uploaded
+
+picture[name] - 
+
+picture[description] -
+
+picture[place] -
+
+## To delete a picture
+
+HTTP method = DELETE
+
+URL = /picture/3.json
+
+Form Parameters
+
+picture[image] - This should be used a name of input field in which file is getting uploaded
+
+picture[name] - 
+
+picture[description] -
+
+picture[place] -
+
 ## To fetch the list of pictures, 
 
-hit the url 'http://apricot-crisp-6005.herokuapp.com/pictures.json'
+URL = 'http://apricot-crisp-6005.herokuapp.com/pictures.json'
 
 When you hit the url, you will get a response like,
 
@@ -10,7 +61,7 @@ When you hit the url, you will get a response like,
 
 ## To fetch individual picture,
 
-hit the url 'http://apricot-crisp-6005.herokuapp.com/pictures/3.json'
+URL = 'http://apricot-crisp-6005.herokuapp.com/pictures/3.json'
 
 When you hit the url, you will get a response like,
 
