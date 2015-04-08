@@ -5,7 +5,7 @@ HTTP method = POST
 URL = /pictures.json
 
 
-Form Parameters
+Form Parameters:
 
 picture[image] - This should be used a name of input field in which file is getting uploaded
 
@@ -21,7 +21,7 @@ HTTP method = PUT
 
 URL = /picture/3.json
 
-Form Parameters
+Form Parameters:
 
 picture[image] - This should be used a name of input field in which file is getting uploaded
 
@@ -37,7 +37,7 @@ HTTP method = DELETE
 
 URL = /picture/3.json
 
-
+Parameter - "id"=>"3"
 
 ## To fetch the list of pictures, 
 
