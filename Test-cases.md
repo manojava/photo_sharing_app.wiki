@@ -196,7 +196,7 @@ undefined local variable or method `new_path' for #<PicturesController:0x0000000
 
 ### Pending test cases are,
 
-1. File should be image (png, jpg,gpeg,gif).
+1. File should be image (png, jpg,jpeg,gif).
 
 2. Name should be single word.
 
