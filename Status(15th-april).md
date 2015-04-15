@@ -571,3 +571,46 @@ done
 </html>
 ``````````````````````````````````````````````
 
+=> new.html
+
+````````````````````````````````````````````````````
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="../../dist/css/bootstrap.min.css" rel="stylesheet">
+<h3>New Image</h3>
+</head>
+
+<body>
+<p><h4> Select a file to upload</h4>
+<%= form_for(@picture, :html => { :multipart => true }) do |f| %>
+  <div class="field">
+    <%= f.file_field :image %>
+  </div>
+</p>
+ <p>
+    <%= f.label :name %><br>
+    <%= f.text_field :name, :placeholder=>"name" %>
+  </p>
+
+  <p>
+    <%= f.label :description %><br>
+    <%= f.text_area :description, :placeholder=>"description" %>
+  </p>
+ <p>
+   <%= f.label :place %><br>
+   <%= f.text_field :place, :placeholder=>"place" %>
+</p>
+
+  <div class="actions">
+    <%= f.submit "Post"%></br></br>
+<% end %>
+
+<a class="btn btn-default" href="/pictures" role="button">Back</a>
+
+<script src="../../dist/js/bootstrap.min.js"></script>
+```````````````````````````````````````````
